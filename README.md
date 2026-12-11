@@ -274,4 +274,4 @@ The raw `Reviews.csv` is not included because of its size. Download it from Kagg
 McAuley, J. and Leskovec, J. *From amateurs to connoisseurs: modeling the evolution of user expertise through online reviews.* WWW 2013. Data from the Stanford Network Analysis Project (SNAP).
 
 ## Author
-**Your Name** | [LinkedIn](https://www.linkedin.com/in/bharath-b-k-664759297) | [GitHub](https://github.com/Bharath-bk-spec)
+**Bharath B K** | [LinkedIn](https://www.linkedin.com/in/bharath-b-k-664759297) | [GitHub](https://github.com/Bharath-bk-spec)
